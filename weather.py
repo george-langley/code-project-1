@@ -22,3 +22,5 @@ else:
     print(f"\n{city} weather as of {time}")
     print(f"Temperature: {temperature}°C")
     print(f"Wind speed: {wind_speed}mph")
+    
+    #checking to see if github is working
